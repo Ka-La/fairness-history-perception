@@ -1,4 +1,4 @@
-### In this folder, you will find:
+### In this repository, you will find:
 
 - Supplementary_Materials_revised.pdf: A PDF with all supplementary materials referenced in the main paper, such as tables of questions (German and English) and the results of the robustness analysis.
 
